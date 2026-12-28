@@ -1,6 +1,6 @@
 # FlipKart-Grid-Week1
 
-Week 1 repository for the Flipkart Grid preparation challenge (first-year IT student).
+Week 1 repository for the Flipkart Grid preparation challenge (second-year IT student).
 
 ## Folder Structure
 
