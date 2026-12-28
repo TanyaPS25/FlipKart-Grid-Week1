@@ -1,0 +1,32 @@
+﻿=== DATE ===
+2026-12-28 14:18:17 +05:30
+
+=== python day3/variables_and_types.py ===
+Name: Tanya | Type: <class 'str'>
+Age: 18 | Type: <class 'int'>
+CGPA: 8.5 | Type: <class 'float'>
+Is student: True | Type: <class 'bool'>
+
+=== python day3/user_input_output.py (inputs: Tanya, 18, 87.5) ===
+Enter your name: Enter your age: Enter your marks (out of 100): 
+Hello, Tanya!
+This year you are 18. Next year you will be 19.
+Your marks: 87.5 / 100
+
+=== python day3/simple_calculator.py (inputs: 10, 3) ===
+Enter first number: Enter second number: 
+10.0 + 3.0 = 13.0
+10.0 - 3.0 = 7.0
+10.0 * 3.0 = 30.0
+10.0 ** 3.0 = 1000.0
+10.0 / 3.0 = 3.3333333333333335
+10.0 // 3.0 = 3.0
+10.0 % 3.0 = 1.0
+
+=== python day3/simple_calculator.py (inputs: 10, 0) ===
+Enter first number: Enter second number: 
+10.0 + 0.0 = 10.0
+10.0 - 0.0 = 10.0
+10.0 * 0.0 = 0.0
+10.0 ** 0.0 = 1.0
+Cannot divide by 0.

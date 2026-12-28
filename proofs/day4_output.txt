@@ -1,0 +1,45 @@
+﻿=== DATE ===
+2026-12-28 14:21:16 +05:30
+
+=== ex1_grade_checker.py (input: 82) ===
+Enter marks (0 to 100): Grade: B
+
+=== ex1_grade_checker.py (input: 105) ===
+Enter marks (0 to 100): Invalid marks
+
+=== ex1_grade_checker.py (input: 35) ===
+Enter marks (0 to 100): Grade: Fail
+
+=== ex2_largest_of_three.py (inputs: 12, 25, 19) ===
+Enter first number: Enter second number: Enter third number: Largest number is: 25.0
+
+=== ex2_largest_of_three.py (inputs: 7, 7, 7) ===
+Enter first number: Enter second number: Enter third number: All three numbers are equal: 7.0
+
+=== ex3_sum_to_n.py (input: 4) ===
+Enter a positive integer n: Sum from 1 to 4 is: 10
+
+=== ex3_sum_to_n.py (input: 10) ===
+Enter a positive integer n: Sum from 1 to 10 is: 55
+
+=== ex4_table_and_evens.py (input: 5) ===
+Enter a number for its multiplication table: 
+Multiplication table of 5:
+5 x 1 = 5
+5 x 2 = 10
+5 x 3 = 15
+5 x 4 = 20
+5 x 5 = 25
+5 x 6 = 30
+5 x 7 = 35
+5 x 8 = 40
+5 x 9 = 45
+5 x 10 = 50
+
+Even numbers from 2 to 20:
+2 4 6 8 10 12 14 16 18 20 
+
+=== ex5_sum_until_zero.py (inputs: 4, 6, 10, 0) ===
+Enter an integer (0 to stop): Enter an integer (0 to stop): Enter an integer (0 to stop): Enter an integer (0 to stop): 
+Non-zero numbers entered: 3
+Total sum: 20
